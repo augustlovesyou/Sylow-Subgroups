@@ -5,6 +5,6 @@
 
 Hosted at: https://augustlovesyou.github.io/Sylow-Subgroups/
 
-This web app was created for a Math 611 final project. It computes the order of a permutation group and, for each prime dividing its order, the number of Sylow subgroups and generators for one such subgroup.
+This web app was created for a Math 611 Abstract Algebra final project. The app computes the order of a permutation group and, for each prime dividing its order, the number of Sylow subgroups and generators for one such subgroup.
 
-A preliminary writeup for the math behind the computer algebra is in the codebase
+The repository contains a writeup in 611_project.pdf. This includes an AI reflection, the theorems used behind the mathematics of this project, an explanation of the Schreier--Sims algorithm, and a hand worked example.
